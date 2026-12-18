@@ -203,7 +203,14 @@ img { max-width: 100%; }
   letter-spacing:.2em;
   text-align:right;
 }
-.taxonomy a { display: block; }
+.taxonomy a {
+  display: block;
+  width: fit-content;
+  margin-left: auto;
+  text-decoration: underline;
+  text-decoration-color: var(--magenta);
+  text-underline-offset: .25em;
+}
 .taxonomy a:hover, .taxonomy a:focus-visible { color: var(--magenta); }
 .latest-list {
   grid-column: 1 / 3;
