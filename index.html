@@ -9,6 +9,7 @@ layout: default
 
   <div class="gold-disc" aria-hidden="true"></div>
   <div class="ink-panel" aria-hidden="true"></div>
+  <div class="ink-panel ink-panel-secondary" aria-hidden="true"></div>
   <div class="magenta-panel" aria-hidden="true"></div>
 
   <aside class="identity-card">
@@ -33,10 +34,10 @@ layout: default
   </section>
 
   <div class="taxonomy">
-    <span>FICTION</span>
-    <span>ESSAYS</span>
-    <span>NOTES</span>
-    <span>CONVERSATION</span>
+    <a href="{{ '/writing/' | relative_url }}?category=fiction">FICTION</a>
+    <a href="{{ '/writing/' | relative_url }}?category=essay">ESSAYS</a>
+    <a href="{{ '/writing/' | relative_url }}?category=notes">NOTES</a>
+    <a href="{{ '/writing/' | relative_url }}?category=conversation">CONVERSATION</a>
   </div>
 
   <section class="latest-list">

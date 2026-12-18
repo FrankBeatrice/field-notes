@@ -10,8 +10,10 @@ title: Writing
     <p>Essays, stories, fragments, and notes. Newest first.</p>
   </header>
   <div class="listing-rule"></div>
+  <p id="category-status" role="status" aria-live="polite"></p>
+  <p id="category-empty" hidden>No writing found in this category yet.</p>
   {% for post in site.posts %}
-    <article class="archive-row">
+    <article class="archive-row" data-category="{{ post.category | default: 'Writing' | downcase | escape }}">
       <p class="archive-date">{{ post.date | date: '%Y · %m · %d' }}</p>
       <div>
         <a href="{{ post.url | relative_url }}"><h2>{{ post.title }}</h2></a>
@@ -21,3 +23,4 @@ title: Writing
     </article>
   {% endfor %}
 </section>
+<script src="{{ '/assets/js/writing-filter.js' | relative_url }}" defer></script>
